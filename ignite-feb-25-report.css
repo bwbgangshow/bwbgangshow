@@ -1,7 +1,6 @@
 .u-section-1 .u-sheet-1 {
   min-height: 555px;
 }
-
 .u-section-1 .u-layout-wrap-1 {
   margin-top: 0;
   margin-bottom: 17px;
@@ -46,7 +45,9 @@
   --radius: 50px;
   background-size: cover;
   background-position: 50% 50%;
-}.u-section-1 .u-image-3 {
+}
+
+.u-section-1 .u-image-3 {
   min-height: 538px;
   background-image: url("images/ignite_feb_25_pic3.jpg");
   --radius: 50px;
@@ -154,7 +155,9 @@
   .u-section-1 .u-image-1 {
     min-height: 321px;
   }
-}.u-section-2 .u-sheet-1 {
+}
+
+.u-section-2 .u-sheet-1 {
   min-height: 501px;
 }
 
