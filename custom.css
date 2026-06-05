@@ -1,0 +1,413 @@
+:root {
+  --color-primary: #c62828;
+  --color-primary-hover: #b71c1c;
+  --color-accent: #e53935;
+  --color-dark: #1a1a2e;
+  --color-bg: #fafafa;
+  --color-card: #ffffff;
+  --color-text: #333333;
+  --color-muted: #666666;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.7;
+}
+
+/* =============================================
+   HEADER & NAVIGATION
+   ============================================= */
+.u-header {
+  background: var(--color-card) !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.u-header .u-sheet-1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.u-nav-link {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+  transition: color 0.2s ease;
+}
+
+.u-nav-link:hover,
+.u-nav-link:focus-visible {
+  color: var(--color-primary) !important;
+}
+
+.u-nav-item a[href="./"] {
+  color: var(--color-primary) !important;
+  border-bottom: 3px solid var(--color-primary);
+}
+
+/* Hamburger menu icon color */
+.menu-collapse svg rect {
+  fill: var(--color-primary);
+}
+
+/* =============================================
+   SECTION SPACING & CARDS
+   ============================================= */
+[id^="sec-ignite-"] .u-sheet-1 {
+  padding: clamp(1.5rem, 4vw, 3rem) 0;
+}
+
+[id^="sec-ignite-"] {
+  background: var(--color-bg) !important;
+}
+
+[id^="sec-ignite-"] .u-layout-wrap-1 {
+  background: var(--color-card);
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  border-left: 4px solid var(--color-primary);
+  overflow: hidden;
+}
+
+/* Event text column inside card */
+[id^="sec-ignite-"] .u-layout-cell-1 {
+  min-height: auto !important;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-card) !important;
+}
+
+[id^="sec-ignite-"] .u-container-layout-1 {
+  padding: clamp(1.5rem, 3vw, 2.5rem) !important;
+  text-align: center;
+}
+
+[id^="sec-ignite-"] .u-text-3 {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+[id^="sec-ignite-"] .u-btn-1 {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* Event images inside card */
+[id^="sec-ignite-"] .u-image-1,
+[id^="sec-ignite-"] .u-image-2,
+[id^="sec-ignite-"] .u-image-3 {
+  min-height: 300px !important;
+  transition: transform 0.3s ease;
+}
+
+[id^="sec-ignite-"] .u-image-1:hover,
+[id^="sec-ignite-"] .u-image-2:hover,
+[id^="sec-ignite-"] .u-image-3:hover {
+  transform: scale(1.03);
+}
+
+@media (max-width: 767px) {
+  [id^="sec-ignite-"] .u-layout-row {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  [id^="sec-ignite-"] .u-layout-cell-1 {
+    width: 100% !important;
+  }
+
+  [id^="sec-ignite-"] .u-image-1,
+  [id^="sec-ignite-"] .u-image-2,
+  [id^="sec-ignite-"] .u-image-3 {
+    min-height: 200px !important;
+    border-radius: 16px 16px 0 0;
+  }
+}
+
+/* =============================================
+   WHAT IS A GANG SHOW? INTRO
+   ============================================= */
+#sec-whatisgangshow {
+  background: #fef2f2;
+  border-left: 4px solid var(--color-primary);
+  border-radius: 12px;
+  margin: 1.5rem auto;
+  padding: 0;
+}
+
+#sec-whatisgangshow .u-sheet-1 {
+  min-height: 0 !important;
+  padding: 1rem 0 !important;
+}
+
+#sec-whatisgangshow h2 {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--color-primary);
+  font-weight: 700;
+  margin-top: 0;
+}
+
+#sec-whatisgangshow p {
+  margin-bottom: 0.5rem;
+}
+
+#sec-whatisgangshow [style*="max-width: 800px"] {
+  max-width: 100% !important;
+  width: 100%;
+  padding: 0;
+}
+
+#sec-whatisgangshow h3 {
+  margin-top: 1rem !important;
+}
+
+#sec-whatisgangshow .u-btn-1 {
+  margin: 1rem auto 0.5rem !important;
+}
+
+/* =============================================
+   YOUTUBE VIDEO SECTION
+   ============================================= */
+#sec-9db3 {
+  background: var(--color-bg) !important;
+}
+
+#sec-9db3 .u-video {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+#sec-9db3 .embed-responsive {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+}
+
+#sec-9db3 .embed-responsive iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#sec-9db3 .u-btn-1 {
+  display: inline-block;
+}
+
+/* =============================================
+   BUTTONS
+   ============================================= */
+.u-btn-1,
+.u-btn {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  padding: 12px 28px !important;
+  border-radius: 8px !important;
+  background: var(--color-primary) !important;
+  color: #ffffff !important;
+  border: none !important;
+  transition: all 0.2s ease !important;
+  display: inline-block;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.u-btn-1:hover,
+.u-btn:hover {
+  background: var(--color-primary-hover) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(198,40,40,0.3);
+}
+
+.u-btn-1:focus-visible,
+.u-btn:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* =============================================
+   TYPOGRAPHY
+   ============================================= */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.2;
+  color: var(--color-dark);
+}
+
+h1 { font-size: clamp(1.75rem, 4vw, 2.5rem); }
+h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); }
+h3 { font-size: clamp(1.25rem, 2.5vw, 1.75rem); }
+
+p, li, .u-text {
+  font-family: 'Roboto', sans-serif;
+  font-size: clamp(1rem, 2.5vw, 1.125rem);
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+/* Section headings in events */
+[id^="sec-ignite-"] .u-text-2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+[id^="sec-ignite-"] .u-text-1 {
+  font-family: 'Roboto', sans-serif;
+  color: var(--color-muted);
+  font-weight: 400;
+}
+
+/* =============================================
+   ABOUT PAGE
+   ============================================= */
+#sec-9962 .u-sheet-1 {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: clamp(2rem, 5vw, 4rem) 1rem;
+}
+
+#sec-9962 h3 {
+  color: var(--color-primary);
+  margin-top: 2rem;
+}
+
+#sec-9962 h3:first-of-type {
+  margin-top: 0;
+}
+
+#sec-9962 p {
+  max-width: 100%;
+}
+
+/* =============================================
+   CONTACT PAGE
+   ============================================= */
+#sec-b556 .u-sheet-1 {
+  padding: clamp(2rem, 5vw, 4rem) 1rem;
+}
+
+#sec-b556 .u-image-1 {
+  border-radius: 50%;
+  max-width: 300px;
+  height: auto;
+}
+
+#sec-b556 .u-text-2 a {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+#sec-b556 .u-text-2 a:hover {
+  text-decoration: underline;
+}
+
+/* =============================================
+   REPORT PAGES
+   ============================================= */
+#sec-9962 img {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin: 1rem 0;
+}
+
+/* =============================================
+   FOOTER
+   ============================================= */
+.u-footer {
+  background: var(--color-dark) !important;
+  border-top: 4px solid var(--color-primary);
+  padding: 2rem 1rem;
+}
+
+.u-footer .u-sheet-1 {
+  text-align: center;
+}
+
+.u-footer .u-text-1 {
+  color: #ffffff !important;
+  font-family: 'Roboto', sans-serif;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* =============================================
+   FOCUS STATES (global)
+   ============================================= */
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Remove default outlines for mouse users */
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* =============================================
+   GENERAL RESPONSIVE
+   ============================================= */
+@media (max-width: 991px) {
+  .u-sheet-1 {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-btn-1,
+  .u-btn {
+    padding: 10px 20px !important;
+    font-size: 0.85rem;
+  }
+}
+
+/* =============================================
+   SKIP TO CONTENT (Accessibility)
+   ============================================= */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 0;
+  z-index: 9999;
+  padding: 12px 24px;
+  background: var(--color-primary);
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 0;
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
